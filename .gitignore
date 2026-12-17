@@ -1,0 +1,61 @@
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.vscode/
+.idea/
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Python runtime / environment
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+.venv/
+venv/
+venv_new/
+env/
+*.egg-info/
+build/
+dist/
+
+# Local regulatory knowledge base and generated FAISS indexes
+/data/
+/vectorstore/
+
+# Local assessment memory, conversation history and checkpoints
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Generated reports, raw evaluation outputs and logs
+/reports/
+/evaluation/results/
+*.log
+*.tmp
+
+# Review screenshots before publishing (may contain confidential inputs)
+/screenshots/
+
+# Local backup versions
+*_backup.py
+app_before_history.py
+app_pre_unification.py
+*.bak
+*.old
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
