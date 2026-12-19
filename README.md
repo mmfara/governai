@@ -131,7 +131,7 @@ The reported development runs used the following locally indexed document:
 | Source authentication | **Not independently verified** |
 | SHA-256 of the development PDF | `1ccd38d1c78482cf2053b70110115adcc5080700acc8bd7bead8cb3579143ccf` |
 
-The EUR-Lex reference point is [Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689). The identifier, file version and hash above describe the local development input; they do not establish that the file is authentic, current, or legally authoritative.
+The EUR-Lex reference point is [Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689). The identifier, file version and hash above describe the local development input.
 
 Obtain an independently verified, appropriate regulatory source. For the existing configuration, place the expected PDF at `data/EU_AI_Act_Updated.pdf`. If using a different document, update the regulatory version and related configuration, rebuild the index, and rerun evaluation before comparing results. PDF page citations depend on the exact document layout.
 
