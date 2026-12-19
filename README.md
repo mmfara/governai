@@ -260,7 +260,6 @@ Do not assume all legacy test scripts are offline; some exercise live API calls 
 
 ## Limitations and future work
 
-- **Source authenticity and currency:** the development PDF was not independently authenticated. A current authoritative source must be verified before relying on output.
 - **Legal interpretation:** provider/deployer roles, applicability, exceptions, transitional provisions, and regulatory requirements may require specialist judgment.
 - **Verifier limitations:** provision/page matching and LLM semantic analysis are fallible. Both may miss misleading phrasing, omissions, and incorrect claims; an LLM-based pass is not independent validation.
 - **Retrieval limitations:** section-level references and complex cross-provision queries can exceed the parser or bounded retrieval budget.
